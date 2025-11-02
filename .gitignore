@@ -1,0 +1,8 @@
+# Ignore Windows metadata files everywhere
+**/desktop.ini
+**/Thumbs.db
+**/fms_metadata.xml
+
+# Ignore macOS and Linux metadata
+**/.DS_Store
+**/*~
