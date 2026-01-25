@@ -12,7 +12,7 @@ Copy and paste the appropriate command into your terminal. These commands use `c
 Includes modern fonts like Segoe UI, Calibri, Cambria, Candara, Consolas, Constantia, and Corbel.
 
 ```sh
-curl -L [https://github.com/tazihad/ttf-ms-fonts/releases/download/1.0.1/ttf-ms-win10.tar.xz](https://github.com/tazihad/ttf-ms-fonts/releases/download/1.0.1/ttf-ms-win10.tar.xz) | (mkdir -p ~/.local/share/fonts && tar -xJ -C ~/.local/share/fonts && fc-cache -fv)
+curl -L https://github.com/tazihad/ttf-ms-fonts/releases/download/1.0.1/ttf-ms-win10.tar.xz | (mkdir -p ~/.local/share/fonts && tar -xJ -C ~/.local/share/fonts && fc-cache -fv)
 ```
 
 ### Windows 7 Fonts
